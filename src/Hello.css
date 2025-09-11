@@ -1,0 +1,12 @@
+h1{
+    color:red;
+}
+h1:hover{
+    color:royalblue;
+}
+h2{
+    color:hotpink;
+}
+h2:hover{
+    color:rebeccapurple;
+}

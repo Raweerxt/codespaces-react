@@ -4,13 +4,12 @@ import './index.css';
 //import App from './App';
 import Hello from './Hello';
 import reportWebVitals from './reportWebVitals';
+import List from './List';
 
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
-    <Hello name="Raweerat" surname="Jomsritanapat"/>
-    <Hello name="Raweerat"/>
-    <Hello surname="Jomsritanapat"/>
+    <List />
   </React.StrictMode>
 );
 
